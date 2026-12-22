@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/City-Clean.png",
+        url: new URL("images/City-Clean.png", siteUrl).href,
         alt: "See The Impact – clean city",
       },
     ],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "See The Impact – Sustainability Scores for Brands & Products",
     description: "Analyze the sustainability impact of brands and products with AI.",
-    images: ["/images/City-Clean.png"],
+    images: [new URL("images/City-Clean.png", siteUrl).href],
   },
   manifest: "/site.webmanifest",
   robots: {

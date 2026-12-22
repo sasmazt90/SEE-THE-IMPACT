@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { siteUrl } from "../lib/site";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -9,22 +10,20 @@ export const metadata: Metadata = {
   description: "See The Impact helps users compare brands, analyze products, and understand sustainability scores through real-time AI-powered insights.",
   keywords: "sustainability, eco score, brand score, product analysis, environmental impact, green alternatives, see the impact",
   authors: [{ name: "See The Impact" }],
-  metadataBase: new URL("https://seetheimpact.com"),
+  metadataBase: new URL(siteUrl),
   alternates: {
-    canonical: "https://seetheimpact.com",
+    canonical: siteUrl,
   },
   openGraph: {
     title: "See The Impact – Sustainability Scores for Brands & Products",
     description: "Instantly see the environmental footprint behind brands and products, powered by AI.",
-    url: "https://seetheimpact.com",
+    url: siteUrl,
     siteName: "See The Impact",
     type: "website",
     images: [
       {
-        url: "/branding/opengraph-image.png",
-        width: 1200,
-        height: 630,
-        alt: "See The Impact - Sustainability Analytics",
+        url: "/images/City-Clean.png",
+        alt: "See The Impact – clean city",
       },
     ],
   },
@@ -32,17 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "See The Impact – Sustainability Scores for Brands & Products",
     description: "Analyze the sustainability impact of brands and products with AI.",
-    images: ["/branding/opengraph-image.png"],
-  },
-  icons: {
-    icon: [
-      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
-      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-      { url: "/favicon.ico", type: "image/x-icon" },
-    ],
-    apple: [
-      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
-    ],
+    images: ["/images/City-Clean.png"],
   },
   manifest: "/site.webmanifest",
   robots: {
@@ -58,9 +47,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <link rel="canonical" href="https://seetheimpact.com" />
-      </head>
       <body className={inter.className}>
         {children}
       </body>

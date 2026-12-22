@@ -1,6 +1,6 @@
 # SEE THE IMPACT
 
-Independent Next.js deployment for seetheimpact.info.
+Independent Next.js deployment for https://seetheimpact.sasmaz.digital/.
 
 ## Background media
 
